@@ -1,11 +1,3 @@
-//
-//  Package.swift
-//  SkyCipherKit
-//
-//  Created by skyler peterson on 3/31/26.
-//
-
-// swift-tools-version: 5.9
 // swift-tools-version: 6.0
 import PackageDescription
 
