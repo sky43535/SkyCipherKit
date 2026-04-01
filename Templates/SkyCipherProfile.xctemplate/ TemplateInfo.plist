@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0">
+<dict>
+    <key>Description</key>
+    <string>SkyCipherKit profile template – required for SkyCipherKit</string>
+    <key>Identifier</key>
+    <string>com.skycipherkit.templates.skycipherprofile</string>
+    <key>Kind</key>
+    <string>Sourcecode</string>
+    <key>Name</key>
+    <string>CryptoProfiles</string>
+    <key>RequiredOptions</key>
+    <array>
+        <dict>
+            <key>Identifier</key>
+            <string>FILE_NAME</string>
+            <key>Type</key>
+            <string>hidden</string>
+            <key>Default</key>
+            <string>CryptoProfiles</string>
+        </dict>
+    </array>
+</dict>
+</plist>
